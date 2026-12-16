@@ -4,7 +4,9 @@ The recipe is a fixed, deterministic text under 1000 characters: soy wax
 and a fragrance load weighed in grams, built only from the public notes
 (rich mahogany, black teakwood, dark oak, frosted lavender), with short
 melting, mixing and pouring steps, a curing time and a burn-safety note.
-It is an original inspired-by blend, not any proprietary formula.
+It is an original inspired-by blend, not any proprietary formula. The
+amounts add up to one pourable 200 g candle: 184 g wax plus a 16 g
+fragrance load, so a first-timer can weigh every part on a kitchen scale.
 """
 
 import os
